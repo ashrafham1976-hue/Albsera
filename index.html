@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مدارس البصيرة | بناء جيل واعٍ بالعلم والإبداع</title>
+<meta name="description" content="مدارس البصيرة: روضة وابتدائي وإعدادي وثانوي. نربّي جيلاً فاهماً للواقع، حاملاً لرسالة التقدم، معتزاً ببلده.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{fontFamily:{cairo:['Cairo','sans-serif']},colors:{navy:'#1b3a8c',navy2:'#122a6b',sun:'#f5a313',sky:'#2f9bdc',mist:'#f3f7ff'}}}}
+</script>
+<style>
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:'Cairo',sans-serif;color:#1e293b}
+.card{background:#fff;border-radius:18px;box-shadow:0 6px 22px rgba(27,58,140,.09);transition:transform .2s}
+.card:hover{transform:translateY(-4px)}
+a:focus-visible,button:focus-visible{outline:3px solid #f5a313;outline-offset:2px}
+nav a.active{color:#1b3a8c;border-bottom:3px solid #f5a313}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+</style>
+</head>
+<body class="bg-white">
+
+<!-- الشريط العلوي -->
+<div class="bg-mist border-b border-slate-200 text-sm">
+  <div class="max-w-6xl mx-auto px-4 py-2 flex items-center justify-between gap-3">
+    <a href="#contact" class="bg-sun text-navy2 font-bold rounded-lg px-4 py-1.5 hover:brightness-95">سجّل الآن</a>
+    <a href="tel:+201093195607" class="text-navy font-semibold" dir="ltr">📞 +20 109 319 5607</a>
+  </div>
+</div>
+
+<!-- الهيدر -->
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="#home" class="flex items-center gap-3">
+      <img src="logo.png" alt="شعار مدارس البصيرة" class="h-11 w-11 object-contain">
+      <span class="leading-tight"><b class="block text-navy text-lg">مدارس البصيرة</b><small class="text-slate-500">بناء جيل واعٍ</small></span>
+    </a>
+    <nav class="hidden lg:flex gap-6 font-semibold text-slate-600" id="nav">
+      <a href="#home" class="py-5">الرئيسية</a>
+      <a href="#about" class="py-5">من نحن</a>
+      <a href="#stages" class="py-5">المراحل الدراسية</a>
+      <a href="#why" class="py-5">لماذا البصيرة</a>
+      <a href="#news" class="py-5">الأخبار والأنشطة</a>
+      <a href="#contact" class="py-5">التسجيل والقبول</a>
+    </nav>
+    <button id="menuBtn" class="lg:hidden p-2 text-navy text-2xl" aria-label="القائمة" aria-expanded="false">☰</button>
+  </div>
+  <div id="mobileNav" class="hidden lg:hidden border-t border-slate-200 bg-white px-4 py-3 grid gap-1 font-semibold text-slate-700">
+    <a href="#home" class="py-2">الرئيسية</a><a href="#about" class="py-2">من نحن</a><a href="#stages" class="py-2">المراحل الدراسية</a>
+    <a href="#why" class="py-2">لماذا البصيرة</a><a href="#news" class="py-2">الأخبار والأنشطة</a><a href="#contact" class="py-2 text-navy">التسجيل والقبول</a>
+  </div>
+</header>
+
+<!-- البانر الرئيسي -->
+<section id="home" class="bg-gradient-to-b from-mist to-white overflow-hidden">
+  <div class="max-w-6xl mx-auto px-4 py-12 lg:py-20 grid lg:grid-cols-2 gap-10 items-center">
+    <div>
+      <span class="inline-block bg-sun/20 text-navy2 text-sm font-bold rounded-full px-4 py-1 mb-5">التسجيل مفتوح للعام الدراسي القادم</span>
+      <h1 class="text-4xl lg:text-6xl font-black text-navy leading-tight">نُعدّ جيل المستقبل<br>بالعلم والإبداع</h1>
+      <p id="about" class="mt-5 text-lg text-slate-600 leading-8 max-w-xl">نريد تنشئة جيلٍ فاهمٍ للواقع، حاملٍ لرسالة التقدم، معتزٍّ ببلده، باحثٍ عن تقدمها. في البصيرة نجمع بين التعليم المتميز والقيم الأصيلة.</p>
+      <div class="mt-7 flex flex-wrap gap-3">
+        <a href="#contact" class="bg-sun text-navy2 font-bold rounded-xl px-7 py-3 shadow hover:brightness-95">التسجيل والقبول</a>
+        <a href="#stages" class="border-2 border-navy text-navy font-bold rounded-xl px-7 py-3 hover:bg-navy hover:text-white">اكتشف مراحلنا</a>
+      </div>
+      <ul class="mt-7 flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold text-slate-600">
+        <li>✔ كادر تعليمي متميز</li><li>✔ بيئة آمنة ومحفزة</li><li>✔ نسبة نجاح 95%</li>
+      </ul>
+    </div>
+    <div class="relative">
+      <div class="rounded-3xl bg-gradient-to-br from-navy to-sky p-8 lg:p-12 shadow-xl flex flex-col items-center text-center text-white min-h-[340px] justify-center">
+        <img src="logo.png" alt="شعار البصيرة" class="h-40 w-40 object-contain bg-white rounded-full p-3 shadow-lg">
+        <p class="mt-6 text-2xl font-black">مدارس البصيرة</p>
+        <p class="mt-1 text-white/85">من الروضة إلى الثانوية</p>
+      </div>
+      <div class="absolute -bottom-4 -start-4 bg-sun text-navy2 font-black rounded-2xl px-5 py-3 shadow-lg">95% نجاح</div>
+    </div>
+  </div>
+</section>
+
+<!-- المراحل -->
+<section id="stages" class="py-16 bg-white">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl font-black text-navy text-center">المراحل الدراسية</h2>
+    <p class="text-center text-slate-500 mt-2 mb-10">رحلة تعليمية متصلة تبدأ من الطفولة المبكرة حتى التخرج</p>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="card overflow-hidden"><div class="h-28 bg-sun flex items-center justify-center text-5xl">🧸</div><div class="p-5"><h3 class="font-black text-navy text-lg">الروضة</h3><p class="text-sm text-slate-600 mt-2 leading-7">تنمية المهارات الأولى عبر اللعب والتعلم بالأنشطة الممتعة والمنظمة.</p></div></div>
+      <div class="card overflow-hidden"><div class="h-28 bg-sky flex items-center justify-center text-5xl">🔤</div><div class="p-5"><h3 class="font-black text-navy text-lg">المرحلة الابتدائية</h3><p class="text-sm text-slate-600 mt-2 leading-7">تأسيس قوي في اللغة والحساب والعلوم مع غرس القيم وحب التعلم.</p></div></div>
+      <div class="card overflow-hidden"><div class="h-28 bg-navy flex items-center justify-center text-5xl">🔬</div><div class="p-5"><h3 class="font-black text-navy text-lg">المرحلة الإعدادية</h3><p class="text-sm text-slate-600 mt-2 leading-7">تنمية التفكير والمهارات ودعم الاكتشاف والإبداع والمسؤولية.</p></div></div>
+      <div class="card overflow-hidden"><div class="h-28 bg-navy2 flex items-center justify-center text-5xl">🎓</div><div class="p-5"><h3 class="font-black text-navy text-lg">المرحلة الثانوية</h3><p class="text-sm text-slate-600 mt-2 leading-7">إعداد الطالب للجامعة والحياة بتفوق علمي ووعي بقضايا وطنه.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- لماذا -->
+<section id="why" class="py-16 bg-mist">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl font-black text-navy text-center">لماذا مدرستنا؟</h2>
+    <p class="text-center text-slate-500 mt-2 mb-10">مزايا تجعلنا الخيار الأول للأهالي والطلاب</p>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="card p-6"><div class="text-3xl">🛡️</div><h3 class="font-black text-navy mt-3">بيئة آمنة ورعاية متكاملة</h3><p class="text-sm text-slate-600 mt-1 leading-7">متابعة دائمة لسلامة الطالب ونفسيته وسلوكه.</p></div>
+      <div class="card p-6"><div class="text-3xl">💻</div><h3 class="font-black text-navy mt-3">تعليم تقني متكامل</h3><p class="text-sm text-slate-600 mt-1 leading-7">دمج التكنولوجيا الحديثة في أساليب التعليم اليومية.</p></div>
+      <div class="card p-6"><div class="text-3xl">👩‍🏫</div><h3 class="font-black text-navy mt-3">كادر تعليمي متميز</h3><p class="text-sm text-slate-600 mt-1 leading-7">معلمون مؤهلون يجمعون الخبرة والحرص على الطالب.</p></div>
+      <div class="card p-6"><div class="text-3xl">🎨</div><h3 class="font-black text-navy mt-3">أنشطة إبداعية ورياضية</h3><p class="text-sm text-slate-600 mt-1 leading-7">أنشطة ومسابقات تصقل المواهب وتبني الشخصية.</p></div>
+      <div class="card p-6"><div class="text-3xl">🤝</div><h3 class="font-black text-navy mt-3">شراكة وتواصل مستمر</h3><p class="text-sm text-slate-600 mt-1 leading-7">قنوات تواصل واضحة بين المدرسة وولي الأمر.</p></div>
+      <div class="card p-6"><div class="text-3xl">🌍</div><h3 class="font-black text-navy mt-3">برامج تخدم الوطن</h3><p class="text-sm text-slate-600 mt-1 leading-7">ترسيخ الاعتزاز بالبلد والبحث عن سبل تقدمه.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- الإحصائيات (عدّل الأرقام حسب بيانات المدرسة) -->
+<section class="bg-navy text-white py-12">
+  <div class="max-w-6xl mx-auto px-4 grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+    <div><div class="text-4xl font-black"><span class="count" data-to="95">0</span>%</div><p class="text-white/80 mt-1">نسبة النجاح</p></div>
+    <div><div class="text-4xl font-black"><span class="count" data-to="4">0</span></div><p class="text-white/80 mt-1">مراحل دراسية</p></div>
+    <div><div class="text-4xl font-black"><span class="count" data-to="50">0</span>+</div><p class="text-white/80 mt-1">معلم ومعلمة</p></div>
+    <div><div class="text-4xl font-black"><span class="count" data-to="500">0</span>+</div><p class="text-white/80 mt-1">طالب وطالبة</p></div>
+  </div>
+</section>
+
+<!-- الأخبار -->
+<section id="news" class="py-16 bg-white">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl font-black text-navy text-center">أخبار وأنشطة المدرسة</h2>
+    <p class="text-center text-slate-500 mt-2 mb-10">تابعوا آخر فعالياتنا وإنجازات طلابنا</p>
+    <div class="grid md:grid-cols-3 gap-6">
+      <article class="card overflow-hidden"><div class="h-36 bg-gradient-to-br from-sky to-navy flex items-center justify-center text-5xl">🔭</div><div class="p-5"><h3 class="font-black text-navy">معرض العلوم والابتكار</h3><p class="text-sm text-slate-600 mt-2 leading-7">عرض الطلاب مشاريعهم العلمية أمام أولياء الأمور والزوار.</p></div></article>
+      <article class="card overflow-hidden"><div class="h-36 bg-gradient-to-br from-sun to-orange-500 flex items-center justify-center text-5xl">⚽</div><div class="p-5"><h3 class="font-black text-navy">يوم رياضي مفتوح</h3><p class="text-sm text-slate-600 mt-2 leading-7">منافسات ودّية وروح رياضية بين طلاب المراحل المختلفة.</p></div></article>
+      <article class="card overflow-hidden"><div class="h-36 bg-gradient-to-br from-navy to-navy2 flex items-center justify-center text-5xl">🏆</div><div class="p-5"><h3 class="font-black text-navy">تكريم الطلاب المتفوقين</h3><p class="text-sm text-slate-600 mt-2 leading-7">احتفال بالمتفوقين دراسياً وسلوكياً مع نهاية الفصل.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- التواصل والتسجيل + الفوتر -->
+<footer id="contact" class="bg-navy2 text-white pt-14">
+  <div class="max-w-6xl mx-auto px-4 grid lg:grid-cols-3 gap-10">
+    <div>
+      <div class="flex items-center gap-3">
+        <img src="logo.png" alt="شعار البصيرة" class="h-12 w-12 object-contain bg-white rounded-full p-1">
+        <b class="text-xl">مدارس البصيرة</b>
+      </div>
+      <p class="mt-4 text-white/75 leading-8 text-sm">جيلٌ فاهمٌ للواقع، حاملٌ لرسالة التقدم، معتزٌّ ببلده.</p>
+      <a href="https://wa.me/201093195607?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84%20%D9%81%D9%8A%20%D9%85%D8%AF%D8%A7%D8%B1%D8%B3%20%D8%A7%D9%84%D8%A8%D8%B5%D9%8A%D8%B1%D8%A9" target="_blank" rel="noopener" class="inline-block mt-5 bg-sun text-navy2 font-bold rounded-xl px-6 py-3 hover:brightness-95">سجّل عبر واتساب</a>
+    </div>
+    <div>
+      <h3 class="font-black text-lg mb-4">تواصل معنا</h3>
+      <ul class="space-y-3 text-white/85 text-sm leading-7">
+        <li>👤 أشرف حامد</li>
+        <li>📞 <a href="tel:+201093195607" dir="ltr" class="underline">+20 109 319 5607</a></li>
+        <li>📍 أنجولي، جزر القمر</li>
+      </ul>
+      <h3 class="font-black text-lg mt-7 mb-3">روابط سريعة</h3>
+      <div class="flex flex-wrap gap-x-5 gap-y-2 text-sm text-white/80">
+        <a href="#stages">المراحل</a><a href="#why">المزايا</a><a href="#news">الأخبار</a><a href="#home">الرئيسية</a>
+      </div>
+    </div>
+    <div>
+      <h3 class="font-black text-lg mb-4">موقعنا على الخريطة</h3>
+      <iframe title="موقع المدرسة" class="w-full h-44 rounded-xl border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q=Anjouan,Comoros&output=embed"></iframe>
+    </div>
+  </div>
+  <div class="mt-12 border-t border-white/15 py-5 text-center text-xs text-white/60">
+    © <span id="yr"></span> مدارس البصيرة. جميع الحقوق محفوظة.
+  </div>
+</footer>
+
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+const mb=document.getElementById('menuBtn'),mn=document.getElementById('mobileNav');
+mb.addEventListener('click',()=>{const o=mn.classList.toggle('hidden');mb.setAttribute('aria-expanded',String(!o))});
+mn.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mn.classList.add('hidden');mb.setAttribute('aria-expanded','false')}));
+const links=[...document.querySelectorAll('#nav a')];
+const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+addEventListener('scroll',()=>{let i=0;secs.forEach((s,n)=>{if(s&&s.getBoundingClientRect().top<120)i=n});links.forEach((a,n)=>a.classList.toggle('active',n===i))},{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);const t=+e.target.dataset.to;if(matchMedia('(prefers-reduced-motion:reduce)').matches){e.target.textContent=t;return}let n=0;const st=Math.max(1,Math.ceil(t/60));const id=setInterval(()=>{n=Math.min(t,n+st);e.target.textContent=n;if(n>=t)clearInterval(id)},25)}),{threshold:.5});
+document.querySelectorAll('.count').forEach(c=>io.observe(c));
+</script>
+</body>
+</html>
